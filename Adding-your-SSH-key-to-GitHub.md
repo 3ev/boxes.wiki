@@ -1,0 +1,1 @@
+In order to access GitHub using your account, you'll need to ensure you've added your SSH key. See the [GitHub guide](https://help.github.com/articles/generating-ssh-keys/#step-4-add-your-ssh-key-to-your-account) for information on how to do this.
