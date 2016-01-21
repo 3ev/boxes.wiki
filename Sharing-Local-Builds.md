@@ -10,7 +10,7 @@ Your Vagrant builds should use subdomains of the domain you're supplied. For exa
 
 Normally, you would have to add a line to your `/etc/hosts` file for each build domain to make it point to your Vagrant machine. To ease this process, we'll be using [Dnsmasq](http://www.thekelleys.org.uk/dnsmasq/doc.html) to set this up for all subdomains of your supplied development domain. This is a quick and hassle free process, and means that you no longer have to mess around with your hosts file!
 
-The setup is as follows. We make the following assumptions about your setup, so please adjust where applicable:
+The setup is as follows. We'll make the following assumptions about your setup, so please adjust where applicable:
 
 * Your supplied domain is `my-domain.com`
 * The **private network IP** of your Vagrant machine is our default, `192.168.56.101`
