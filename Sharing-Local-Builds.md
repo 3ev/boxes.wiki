@@ -69,3 +69,10 @@ $ vagrant share --domain my-domain.com --name build-subdomain --http 80
 That's it! Other developers will now be able to access your build at the listed URL (which will be the same as the one that you use for local development). The `vagrant share` process runs in the foreground, so to stop sharing your build, just `ctrl+C`.
 
 If you want to share multiple builds at once, simply do so using multiple terminal windows.
+
+###Useful Links/References
+
+* https://github.com/fideloper/Vaprobash/issues/193
+* https://echo.co/blog/never-touch-your-local-etchosts-file-os-x-again
+* https://gist.github.com/r10r/5108046
+* https://passingcuriosity.com/2013/dnsmasq-dev-osx/
