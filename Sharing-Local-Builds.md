@@ -27,11 +27,10 @@ mkdir -pv $(brew --prefix)/etc/
 echo 'address=/.my-domain.com/192.168.56.101' > $(brew --prefix)/etc/dnsmasq.conf
 echo 'nameserver 127.0.0.1\ndomain my-domain.com' | sudo tee /etc/resolver/vagrant
 
-# Make it run at startup, and start it now
+# Make it run at startup
 
 sudo cp -v $(brew --prefix dnsmasq)/homebrew.mxcl.dnsmasq.plist /Library/LaunchDaemons
 sudo launchctl load -w /Library/LaunchDaemons/homebrew.mxcl.dnsmasq.plist
-sudo launchctl start homebrew.mxcl.dnsmasq
 ```
 
 Then, restart your Mac. Once that's done, you should have wildcard DNS for your supplied development domain that points to your Vagrant machine(s).
