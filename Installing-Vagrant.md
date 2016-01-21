@@ -22,7 +22,6 @@ $ brew install caskroom/cask/brew-cask
 Docs: https://www.virtualbox.org/manual/UserManual.html
 
 ```sh
-$ brew update
 $ brew cask install virtualbox
 ```
 
@@ -31,7 +30,6 @@ $ brew cask install virtualbox
 Docs: https://docs.vagrantup.com/v2/
 
 ```sh
-$ brew update
 $ brew cask install vagrant
 ```
 
