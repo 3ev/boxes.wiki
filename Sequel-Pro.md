@@ -7,7 +7,7 @@ It's easy to setup [Sequel Pro](http://www.sequelpro.com/) to access your Vagran
 * SSH Host: `127.0.0.1`
 * SSH User: `vagrant`
 * SSH Key: `~/.vagrant.d/insecure_private_key`
-* SSH Port: `2222` (**this will differ per box - check the box's README**)
+* SSH Port: `2222` (this should match whatever port you've configured in `settings.yaml`)
 
 If you change any of the default Vagrant settings, you'll need to edit these appropriately.
 
