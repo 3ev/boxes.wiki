@@ -24,8 +24,9 @@ $ brew install dnsmasq
 # Add configuration (and a host resolver) for your domain (note the '.' before it in dnsmasq.conf!)
 
 mkdir -pv $(brew --prefix)/etc/
-echo 'address=/.my-domain.com/192.168.56.101' > $(brew --prefix)/etc/dnsmasq.conf
-echo 'nameserver 127.0.0.1\ndomain my-domain.com' | sudo tee /etc/resolver/vagrant
+echo "address=/.my-domain.com/192.168.56.101" > $(brew --prefix)/etc/dnsmasq.conf
+sudo mkdir /etc/resolver
+echo -e "nameserver 127.0.0.1\ndomain my-domain.com" | sudo tee /etc/resolver/vagrant
 
 # Make it run at startup
 
