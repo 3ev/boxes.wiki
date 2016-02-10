@@ -1,4 +1,4 @@
-This guide details how to setup domains you can use the ease local development.
+This guide details how to setup domains you can use to ease local development.
 
 ###Dev Domains
 
