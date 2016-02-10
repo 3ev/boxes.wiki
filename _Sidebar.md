@@ -5,6 +5,7 @@
 * [[Installing Vagrant]]
 * [[Accessing Hosts]]
 * [[SSH Keys]]
+* [[Local Domains]]
 
 **Misc**
 
