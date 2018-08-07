@@ -1,12 +1,12 @@
 This guide details how to setup domains you can use to ease local development.
 
-###Dev Domains
+### Dev Domains
 
 In order to make sharing your work easiest for everybody, each developer will have their own custom domain which they should use for all of their Vagrant builds. This domain will take the place of `.local` or `.dev` or whatever you've been using so far.
 
 Your Vagrant builds should use subdomains of the domain you're supplied. For example, if your domain is `my-domain.com`, each build should have a base URL of `build-1.my-domain.com` or `build-2.my-domain.com` etc.
 
-###Wildcard DNS
+### Wildcard DNS
 
 Normally, you would have to add a line to your `/etc/hosts` file for each build domain to make it point to your Vagrant machine. To ease this process, we'll be using [Dnsmasq](http://www.thekelleys.org.uk/dnsmasq/doc.html) to set this up for all subdomains of your supplied development domain. This is a quick and hassle free process, and means that you no longer have to mess around with your hosts file!
 
