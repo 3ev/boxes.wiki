@@ -8,15 +8,6 @@ Docs: http://brew.sh/
 $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 
-#### Install Homebrew Cask
-
-Docs: http://caskroom.io/
-
-```sh
-$ brew update
-$ brew install caskroom/cask/brew-cask
-```
-
 #### Install Virtualbox
 
 Docs: https://www.virtualbox.org/manual/UserManual.html
