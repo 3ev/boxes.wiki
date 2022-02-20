@@ -1,6 +1,6 @@
 You can install Vagrant and Virtualbox on OSX entirely from the command line, using [Homebrew](http://brew.sh/) and [Homebrew Cask](http://caskroom.io/).
 
-####Install Homebrew
+#### Install Homebrew
 
 Docs: http://brew.sh/
 
@@ -8,7 +8,7 @@ Docs: http://brew.sh/
 $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 
-####Install Homebrew Cask
+#### Install Homebrew Cask
 
 Docs: http://caskroom.io/
 
@@ -17,7 +17,7 @@ $ brew update
 $ brew install caskroom/cask/brew-cask
 ```
 
-####Install Virtualbox
+#### Install Virtualbox
 
 Docs: https://www.virtualbox.org/manual/UserManual.html
 
@@ -25,7 +25,7 @@ Docs: https://www.virtualbox.org/manual/UserManual.html
 $ brew cask install virtualbox
 ```
 
-####Install Vagrant
+#### Install Vagrant
 
 Docs: https://docs.vagrantup.com/v2/
 
@@ -33,7 +33,7 @@ Docs: https://docs.vagrantup.com/v2/
 $ brew cask install vagrant
 ```
 
-####Install vagrant-vbguest plugin
+#### Install vagrant-vbguest plugin
 
 Docs: https://github.com/dotless-de/vagrant-vbguest/
 
