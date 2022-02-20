@@ -22,7 +22,7 @@ $ brew install caskroom/cask/brew-cask
 Docs: https://www.virtualbox.org/manual/UserManual.html
 
 ```sh
-$ brew cask install virtualbox
+$ brew install --cask virtualbox
 ```
 
 #### Install Vagrant
@@ -30,7 +30,7 @@ $ brew cask install virtualbox
 Docs: https://docs.vagrantup.com/v2/
 
 ```sh
-$ brew cask install vagrant
+$ brew install --cask vagrant
 ```
 
 #### Install vagrant-vbguest plugin
